@@ -1,0 +1,11 @@
+{
+  "title": "Trilha.Academica.app",
+  "description": "Access course information and professor details, receive enrollment recommendations based on career goals, and manage academic history for students.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
